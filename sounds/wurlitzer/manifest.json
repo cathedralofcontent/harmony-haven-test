@@ -1,0 +1,488 @@
+{
+  "id": "wurlitzer",
+  "name": "Wurlitzer",
+  "credit": "Wurlitzer EP200 from E-Pianos by Greg Sullivan, licensed under CC BY 3.0. Converted to Opus for Harmony Haven.",
+  "license": "CC-BY-3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+  "release": 0.2,
+  "velocityTracking": 0.93,
+  "gain": 4.2,
+  "regions": [
+    {
+      "file": "a1pp.ogg",
+      "key": 33,
+      "lokey": 33,
+      "hikey": 35,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -3.2,
+      "tune": -5.0
+    },
+    {
+      "file": "a1pp.ogg",
+      "key": 33,
+      "lokey": 36,
+      "hikey": 38,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -3.5,
+      "tune": -5.0
+    },
+    {
+      "file": "a1mp.ogg",
+      "key": 33,
+      "lokey": 33,
+      "hikey": 35,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -3.8,
+      "tune": -5.0
+    },
+    {
+      "file": "a1f.ogg",
+      "key": 33,
+      "lokey": 33,
+      "hikey": 35,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -4.7,
+      "tune": -5.0
+    },
+    {
+      "file": "a1ff.ogg",
+      "key": 33,
+      "lokey": 33,
+      "hikey": 35,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.3,
+      "tune": -5.0
+    },
+    {
+      "file": "c2f.ogg",
+      "key": 36,
+      "lokey": 36,
+      "hikey": 38,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.0,
+      "tune": -7.0
+    },
+    {
+      "file": "c2ff.ogg",
+      "key": 36,
+      "lokey": 36,
+      "hikey": 38,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.3,
+      "tune": -7.0
+    },
+    {
+      "file": "e2mp.ogg",
+      "key": 40,
+      "lokey": 36,
+      "hikey": 41,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -4.2,
+      "tune": -4.0
+    },
+    {
+      "file": "f2f.ogg",
+      "key": 41,
+      "lokey": 39,
+      "hikey": 44,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -4.7,
+      "tune": -6.0
+    },
+    {
+      "file": "f2ff.ogg",
+      "key": 41,
+      "lokey": 39,
+      "hikey": 44,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": -6.0
+    },
+    {
+      "file": "ab2pp.ogg",
+      "key": 44,
+      "lokey": 39,
+      "hikey": 47,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -4.2,
+      "tune": -8.0
+    },
+    {
+      "file": "a2mp.ogg",
+      "key": 45,
+      "lokey": 42,
+      "hikey": 47,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -4.7,
+      "tune": -2.0
+    },
+    {
+      "file": "b2f.ogg",
+      "key": 47,
+      "lokey": 45,
+      "hikey": 50,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.0,
+      "tune": -8.0
+    },
+    {
+      "file": "b2ff.ogg",
+      "key": 47,
+      "lokey": 45,
+      "hikey": 50,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": -8.0
+    },
+    {
+      "file": "eb3pp.ogg",
+      "key": 51,
+      "lokey": 48,
+      "hikey": 53,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -4.7,
+      "tune": -10.0
+    },
+    {
+      "file": "eb3mp.ogg",
+      "key": 51,
+      "lokey": 48,
+      "hikey": 53,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.1,
+      "tune": -9.0
+    },
+    {
+      "file": "e3f.ogg",
+      "key": 52,
+      "lokey": 51,
+      "hikey": 53,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -4.7,
+      "tune": -4.0
+    },
+    {
+      "file": "e3ff.ogg",
+      "key": 52,
+      "lokey": 51,
+      "hikey": 53,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": -2.0
+    },
+    {
+      "file": "ab3pp.ogg",
+      "key": 56,
+      "lokey": 54,
+      "hikey": 59,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.5,
+      "tune": -12.0
+    },
+    {
+      "file": "ab3mp.ogg",
+      "key": 56,
+      "lokey": 54,
+      "hikey": 59,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.3,
+      "tune": -8.0
+    },
+    {
+      "file": "ab3f.ogg",
+      "key": 56,
+      "lokey": 54,
+      "hikey": 59,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -4.8,
+      "tune": -11.0
+    },
+    {
+      "file": "ab3ff.ogg",
+      "key": 56,
+      "lokey": 54,
+      "hikey": 59,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": -8.0
+    },
+    {
+      "file": "db4pp.ogg",
+      "key": 61,
+      "lokey": 60,
+      "hikey": 62,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.2,
+      "tune": -2.0
+    },
+    {
+      "file": "db4mp.ogg",
+      "key": 61,
+      "lokey": 60,
+      "hikey": 62,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.3,
+      "tune": 4.0
+    },
+    {
+      "file": "db4f.ogg",
+      "key": 61,
+      "lokey": 60,
+      "hikey": 65,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -4.8,
+      "tune": -2.0
+    },
+    {
+      "file": "db4ff.ogg",
+      "key": 61,
+      "lokey": 60,
+      "hikey": 62,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": 2.0
+    },
+    {
+      "file": "e4ff.ogg",
+      "key": 64,
+      "lokey": 63,
+      "hikey": 65,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": -3.0
+    },
+    {
+      "file": "gb4mp.ogg",
+      "key": 66,
+      "lokey": 63,
+      "hikey": 68,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.4,
+      "tune": 7.0
+    },
+    {
+      "file": "g4pp.ogg",
+      "key": 67,
+      "lokey": 63,
+      "hikey": 68,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.2,
+      "tune": -2.0
+    },
+    {
+      "file": "g4ff.ogg",
+      "key": 67,
+      "lokey": 66,
+      "hikey": 68,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.4,
+      "tune": 3.0
+    },
+    {
+      "file": "ab4f.ogg",
+      "key": 68,
+      "lokey": 66,
+      "hikey": 71,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.0
+    },
+    {
+      "file": "b4mp.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 71,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.2,
+      "tune": -5.0
+    },
+    {
+      "file": "db5pp.ogg",
+      "key": 73,
+      "lokey": 69,
+      "hikey": 74,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.4,
+      "tune": -5.0
+    },
+    {
+      "file": "db5mp.ogg",
+      "key": 73,
+      "lokey": 72,
+      "hikey": 74,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.4,
+      "tune": 3.0
+    },
+    {
+      "file": "db5f.ogg",
+      "key": 73,
+      "lokey": 72,
+      "hikey": 77,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -6.0,
+      "tune": 3.0
+    },
+    {
+      "file": "db5ff.ogg",
+      "key": 73,
+      "lokey": 69,
+      "hikey": 77,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -3.5,
+      "tune": -1.0
+    },
+    {
+      "file": "g5mp.ogg",
+      "key": 79,
+      "lokey": 75,
+      "hikey": 80,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.4,
+      "tune": -8.0
+    },
+    {
+      "file": "g5mp.ogg",
+      "key": 79,
+      "lokey": 75,
+      "hikey": 80,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.4,
+      "tune": -8.0
+    },
+    {
+      "file": "g5f.ogg",
+      "key": 79,
+      "lokey": 78,
+      "hikey": 80,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.9,
+      "tune": -7.0
+    },
+    {
+      "file": "g5ff.ogg",
+      "key": 79,
+      "lokey": 78,
+      "hikey": 80,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -4.9,
+      "tune": -7.0
+    },
+    {
+      "file": "db6mp.ogg",
+      "key": 85,
+      "lokey": 81,
+      "hikey": 89,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.6,
+      "tune": 6.0
+    },
+    {
+      "file": "db6mp.ogg",
+      "key": 85,
+      "lokey": 81,
+      "hikey": 89,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.6,
+      "tune": 6.0
+    },
+    {
+      "file": "db6f.ogg",
+      "key": 85,
+      "lokey": 81,
+      "hikey": 89,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.9
+    },
+    {
+      "file": "db6f.ogg",
+      "key": 85,
+      "lokey": 81,
+      "hikey": 89,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -5.5
+    },
+    {
+      "file": "ab6mp.ogg",
+      "key": 92,
+      "lokey": 90,
+      "hikey": 96,
+      "lovel": 1,
+      "hivel": 37,
+      "volume": -5.7,
+      "tune": 2.0
+    },
+    {
+      "file": "ab6mp.ogg",
+      "key": 92,
+      "lokey": 90,
+      "hikey": 96,
+      "lovel": 38,
+      "hivel": 65,
+      "volume": -5.7,
+      "tune": 2.0
+    },
+    {
+      "file": "ab6f.ogg",
+      "key": 92,
+      "lokey": 90,
+      "hikey": 96,
+      "lovel": 66,
+      "hivel": 89,
+      "volume": -5.9
+    },
+    {
+      "file": "ab6f.ogg",
+      "key": 92,
+      "lokey": 90,
+      "hikey": 96,
+      "lovel": 90,
+      "hivel": 127,
+      "volume": -6.0
+    }
+  ]
+}

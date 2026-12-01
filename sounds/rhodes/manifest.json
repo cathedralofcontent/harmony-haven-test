@@ -1,0 +1,688 @@
+{
+  "id": "rhodes",
+  "name": "Rhodes",
+  "credit": "Samples from jRhodes3d by Jeff Learman (1977 Rhodes Mark I Stage 73), licensed under CC BY 4.0. Trimmed and converted to Opus for Harmony Haven.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://github.com/sfzinstruments/jlearman.jRhodes3d",
+  "release": 0.3,
+  "velocityTracking": 0.93,
+  "gain": -7.7,
+  "regions": [
+    {
+      "file": "A_029__F1_5.ogg",
+      "key": 29,
+      "lokey": 24,
+      "hikey": 32,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_029__F1_4.ogg",
+      "key": 29,
+      "lokey": 24,
+      "hikey": 32,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_029__F1_3.ogg",
+      "key": 29,
+      "lokey": 24,
+      "hikey": 32,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_029__F1_2.ogg",
+      "key": 29,
+      "lokey": 24,
+      "hikey": 32,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_029__F1_1.ogg",
+      "key": 29,
+      "lokey": 24,
+      "hikey": 32,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_035__B1_5.ogg",
+      "key": 35,
+      "lokey": 33,
+      "hikey": 37,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_035__B1_4.ogg",
+      "key": 35,
+      "lokey": 33,
+      "hikey": 37,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_035__B1_3.ogg",
+      "key": 35,
+      "lokey": 33,
+      "hikey": 37,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_035__B1_2.ogg",
+      "key": 35,
+      "lokey": 33,
+      "hikey": 37,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_035__B1_1.ogg",
+      "key": 35,
+      "lokey": 33,
+      "hikey": 37,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_040__E2_5.ogg",
+      "key": 40,
+      "lokey": 38,
+      "hikey": 42,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_040__E2_4.ogg",
+      "key": 40,
+      "lokey": 38,
+      "hikey": 42,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_040__E2_3.ogg",
+      "key": 40,
+      "lokey": 38,
+      "hikey": 42,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_040__E2_2.ogg",
+      "key": 40,
+      "lokey": 38,
+      "hikey": 42,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_040__E2_1.ogg",
+      "key": 40,
+      "lokey": 38,
+      "hikey": 42,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_045__A2_5.ogg",
+      "key": 45,
+      "lokey": 43,
+      "hikey": 47,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_045__A2_4.ogg",
+      "key": 45,
+      "lokey": 43,
+      "hikey": 47,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_045__A2_3.ogg",
+      "key": 45,
+      "lokey": 43,
+      "hikey": 47,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_045__A2_2.ogg",
+      "key": 45,
+      "lokey": 43,
+      "hikey": 47,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_045__A2_1.ogg",
+      "key": 45,
+      "lokey": 43,
+      "hikey": 47,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_050__D3_5.ogg",
+      "key": 50,
+      "lokey": 48,
+      "hikey": 52,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_050__D3_4.ogg",
+      "key": 50,
+      "lokey": 48,
+      "hikey": 52,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_050__D3_3.ogg",
+      "key": 50,
+      "lokey": 48,
+      "hikey": 52,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_050__D3_2.ogg",
+      "key": 50,
+      "lokey": 48,
+      "hikey": 52,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_050__D3_1.ogg",
+      "key": 50,
+      "lokey": 48,
+      "hikey": 52,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_055__G3_5.ogg",
+      "key": 55,
+      "lokey": 53,
+      "hikey": 57,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_055__G3_4.ogg",
+      "key": 55,
+      "lokey": 53,
+      "hikey": 57,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_055__G3_3.ogg",
+      "key": 55,
+      "lokey": 53,
+      "hikey": 57,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_055__G3_2.ogg",
+      "key": 55,
+      "lokey": 53,
+      "hikey": 57,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_055__G3_1.ogg",
+      "key": 55,
+      "lokey": 53,
+      "hikey": 57,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_059__B3_5.ogg",
+      "key": 59,
+      "lokey": 58,
+      "hikey": 60,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_059__B3_4.ogg",
+      "key": 59,
+      "lokey": 58,
+      "hikey": 60,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_059__B3_3.ogg",
+      "key": 59,
+      "lokey": 58,
+      "hikey": 60,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_059__B3_2.ogg",
+      "key": 59,
+      "lokey": 58,
+      "hikey": 60,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_059__B3_1.ogg",
+      "key": 59,
+      "lokey": 58,
+      "hikey": 60,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_062__D4_5.ogg",
+      "key": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_062__D4_4.ogg",
+      "key": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_062__D4_3.ogg",
+      "key": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_062__D4_2.ogg",
+      "key": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_062__D4_1.ogg",
+      "key": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_065__F4_5.ogg",
+      "key": 65,
+      "lokey": 64,
+      "hikey": 68,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_065__F4_4.ogg",
+      "key": 65,
+      "lokey": 64,
+      "hikey": 68,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_065__F4_3.ogg",
+      "key": 65,
+      "lokey": 64,
+      "hikey": 68,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_065__F4_2.ogg",
+      "key": 65,
+      "lokey": 64,
+      "hikey": 68,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_065__F4_1.ogg",
+      "key": 65,
+      "lokey": 64,
+      "hikey": 68,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_071__B4_5.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 73,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_071__B4_4.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 73,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_071__B4_4.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 73,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_071__B4_2.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 73,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_071__B4_1.ogg",
+      "key": 71,
+      "lokey": 69,
+      "hikey": 73,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_076__E5_5.ogg",
+      "key": 76,
+      "lokey": 74,
+      "hikey": 78,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_076__E5_4.ogg",
+      "key": 76,
+      "lokey": 74,
+      "hikey": 78,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_076__E5_4.ogg",
+      "key": 76,
+      "lokey": 74,
+      "hikey": 78,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_076__E5_2.ogg",
+      "key": 76,
+      "lokey": 74,
+      "hikey": 78,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_076__E5_1.ogg",
+      "key": 76,
+      "lokey": 74,
+      "hikey": 78,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_081__A5_5.ogg",
+      "key": 81,
+      "lokey": 79,
+      "hikey": 83,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_081__A5_4.ogg",
+      "key": 81,
+      "lokey": 79,
+      "hikey": 83,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_081__A5_4.ogg",
+      "key": 81,
+      "lokey": 79,
+      "hikey": 83,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_081__A5_2.ogg",
+      "key": 81,
+      "lokey": 79,
+      "hikey": 83,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_081__A5_2.ogg",
+      "key": 81,
+      "lokey": 79,
+      "hikey": 83,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_086__D6_5.ogg",
+      "key": 86,
+      "lokey": 84,
+      "hikey": 88,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_086__D6_4.ogg",
+      "key": 86,
+      "lokey": 84,
+      "hikey": 88,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_086__D6_4.ogg",
+      "key": 86,
+      "lokey": 84,
+      "hikey": 88,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_086__D6_2.ogg",
+      "key": 86,
+      "lokey": 84,
+      "hikey": 88,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_086__D6_2.ogg",
+      "key": 86,
+      "lokey": 84,
+      "hikey": 88,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_091__G6_5.ogg",
+      "key": 91,
+      "lokey": 89,
+      "hikey": 93,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_091__G6_4.ogg",
+      "key": 91,
+      "lokey": 89,
+      "hikey": 93,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_091__G6_4.ogg",
+      "key": 91,
+      "lokey": 89,
+      "hikey": 93,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_091__G6_2.ogg",
+      "key": 91,
+      "lokey": 89,
+      "hikey": 93,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_091__G6_2.ogg",
+      "key": 91,
+      "lokey": 89,
+      "hikey": 93,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    },
+    {
+      "file": "A_096__C7_5.ogg",
+      "key": 96,
+      "lokey": 94,
+      "hikey": 101,
+      "lovel": 1,
+      "hivel": 47,
+      "volume": 6.0
+    },
+    {
+      "file": "A_096__C7_4.ogg",
+      "key": 96,
+      "lokey": 94,
+      "hikey": 101,
+      "lovel": 48,
+      "hivel": 72,
+      "volume": 6.0
+    },
+    {
+      "file": "A_096__C7_4.ogg",
+      "key": 96,
+      "lokey": 94,
+      "hikey": 101,
+      "lovel": 73,
+      "hivel": 95,
+      "volume": 6.0
+    },
+    {
+      "file": "A_096__C7_2.ogg",
+      "key": 96,
+      "lokey": 94,
+      "hikey": 101,
+      "lovel": 96,
+      "hivel": 111,
+      "volume": 6.0
+    },
+    {
+      "file": "A_096__C7_2.ogg",
+      "key": 96,
+      "lokey": 94,
+      "hikey": 101,
+      "lovel": 112,
+      "hivel": 127,
+      "volume": 6.0
+    }
+  ]
+}
